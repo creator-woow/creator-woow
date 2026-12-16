@@ -2,6 +2,8 @@
 
 Frontend engineer with 5+ years of commercial experience. React, Next.js, TypeScript.
 
+**[Portfolio](https://creator-woow.github.io/)** · **[Live demo](https://creator-woow.github.io/chat-demo/)** · **[danilekkert.work@gmail.com](mailto:danilekkert.work@gmail.com)**
+
 On two of my last three products, I wrote most of the frontend myself:
 
 - **KudaGo, city events guide:** 460 of 570 commits. Event, movie and place pages, search, filters, maps, user profiles, SEO markup.
