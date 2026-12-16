@@ -1,21 +1,28 @@
-# Give me your frontend. I'll take it from Figma to production.
+# I fix slow React interfaces and build new ones from your design
 
-Frontend engineer with 5+ years of commercial experience. React, Next.js, TypeScript.
+Frontend engineer, 5+ years of commercial work with React, Next.js and TypeScript.
 
-**[Portfolio](https://creator-woow.github.io/)** · **[Live demo](https://creator-woow.github.io/chat-demo/)** · **[danilekkert.work@gmail.com](mailto:danilekkert.work@gmail.com)**
+**[Portfolio](https://creator-woow.github.io/)** · **[danilekkert.work@gmail.com](mailto:danilekkert.work@gmail.com)**
 
-Recent work:
+## Try my work
+
+| Project | What is hard about it |
+| --- | --- |
+| **[Slow table, fixed](https://creator-woow.github.io/table/)** | The same 10,000 rows twice. Type in both and compare the wait on your device |
+| **[Messy file import](https://creator-woow.github.io/import/)** | 50,000 rows with typos, mixed dates and duplicates, fixed in place |
+| **[Job planner](https://creator-woow.github.io/planner/)** | Drag and drop, undo, keyboard, and two people moving the same job |
+| **[Sensor chart](https://creator-woow.github.io/sensors/)** | 525,600 readings that stay fast and never hide a spike |
+| **[Customer chat](https://creator-woow.github.io/chat-demo/)** | Messages send themselves after a lost connection |
+
+All the code is in **[frontend-cases](https://github.com/creator-woow/frontend-cases)**.
+
+## Commercial work
 
 - **Energy monitoring platform.** I wrote most of the frontend: zoomable charts, Excel export, alerts, access roles, full mobile version. Then a second app and a UI kit shared by both.
 - **Social platform.** Part of a larger team: chat, video calls, profiles, complex forms.
 
-**Bring me:**
+## Work with me
 
-- a design that has to become a working product
-- a dashboard full of charts, tables, roles and forms
-- a broken or abandoned frontend nobody wants to touch
-- a team that needs someone to own the frontend
+We can start with one paid task at a fixed price, agreed before I write a line. If you don't like how it goes, we stop there.
 
-**Start with one paid task.** Fixed price, agreed before I write a line. If you don't like how I work, we stop there.
-
-**Facts:** Frontend engineer · React, Next.js, TypeScript, Tailwind CSS, Storybook, Chart.js · fluent English · Vietnam, UTC+7 · up to 40 hours/week · contract or project · from $40/hour
+React, Next.js, TypeScript, Tailwind CSS, Ant Design, Storybook, Chart.js · fluent English · Vietnam, UTC+7 · up to 40 hours/week · contract or fixed price · from $40/hour
