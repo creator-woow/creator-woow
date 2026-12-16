@@ -8,6 +8,11 @@ Frontend engineer, 5+ years of commercial work with React, Next.js and TypeScrip
 
 | Project | What is hard about it |
 | --- | --- |
+| **[Ticket sale](https://creator-woow.github.io/tickets/)** | 10,000 seats and 24,000 simulated buyers. Try to get a good one |
+| **[Fleet map](https://creator-woow.github.io/fleet/)** | 100,000 vans moving at once, pick one and follow it |
+| **[Live board](https://creator-woow.github.io/board/)** | A million price updates a second, and you can still click |
+| **[Log search](https://creator-woow.github.io/logs/)** | A million lines searched as you type |
+| **[Spreadsheet](https://creator-woow.github.io/sheet/)** | 40,000 formulas, only the dependent cells recalculate |
 | **[Slow table, fixed](https://creator-woow.github.io/table/)** | The same 10,000 rows twice. Type in both and compare the wait on your device |
 | **[Messy file import](https://creator-woow.github.io/import/)** | 50,000 rows with typos, mixed dates and duplicates, fixed in place |
 | **[Job planner](https://creator-woow.github.io/planner/)** | Drag and drop, undo, keyboard, and two people moving the same job |
