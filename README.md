@@ -4,11 +4,10 @@ Frontend engineer with 5+ years of commercial experience. React, Next.js, TypeSc
 
 **[Portfolio](https://creator-woow.github.io/)** · **[Live demo](https://creator-woow.github.io/chat-demo/)** · **[danilekkert.work@gmail.com](mailto:danilekkert.work@gmail.com)**
 
-On two of my last three products, I wrote most of the frontend myself:
+Recent work:
 
-- **KudaGo, city events guide:** 460 of 570 commits. Event, movie and place pages, search, filters, maps, user profiles, SEO markup.
-- **Energy monitoring platform:** 463 of 501 commits. Zoomable charts, Excel export, alerts, access roles, full mobile version. Then a second app and a UI kit shared by both.
-- **Social platform:** 228 tasks in a larger team. Chat, video calls, profiles, complex forms.
+- **Energy monitoring platform.** I wrote most of the frontend: zoomable charts, Excel export, alerts, access roles, full mobile version. Then a second app and a UI kit shared by both.
+- **Social platform.** Part of a larger team: chat, video calls, profiles, complex forms.
 
 **Bring me:**
 
